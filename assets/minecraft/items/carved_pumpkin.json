@@ -19,6 +19,20 @@
         }
       },
       {
+        "when": "Elf Hat - Ears",
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/elf_hat_ears"
+        }
+      },
+      {
+        "when": "Elf Ears",
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/elf_ears"
+        }
+      },
+      {
         "when": "Holly Left",
         "model": {
           "type": "minecraft:model",
