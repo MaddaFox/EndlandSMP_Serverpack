@@ -1,0 +1,15 @@
+{
+   "pack":{
+      "pack_format":42,
+      "max_format":[
+         97,
+         1
+      ],
+      "min_format":42,
+      "supported_formats":[
+         42,
+         97.1
+      ],
+      "description": "A collection of custom items for enhanced gameplay and roleplay."
+   }
+}
