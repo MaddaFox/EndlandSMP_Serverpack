@@ -1,0 +1,153 @@
+{
+	"format_version": "26.3",
+	"credit": "Original holiday voxel collection | UV: supplied create_right_UV(1).html",
+	"ambientocclusion": false,
+	"textures": {
+		"3": "item/xmas/holly",
+		"particle": "block/hat/3"
+	},
+	"elements": [
+		{
+			"name": "holly_01",
+			"from": [11, 19, -1],
+			"to": [14, 21, 0],
+			"faces": {
+				"north": {"uv": [0, 0, 3, 2], "texture": "#3"},
+				"east": {"uv": [5, 0, 6, 2], "texture": "#3"},
+				"south": {"uv": [0, 2, 3, 4], "texture": "#3"},
+				"west": {"uv": [2, 5, 3, 7], "texture": "#3"},
+				"up": {"uv": [3, 2, 6, 3], "texture": "#3"},
+				"down": {"uv": [3, 3, 6, 4], "texture": "#3"}
+			}
+		},
+		{
+			"name": "holly_02",
+			"from": [9, 20, -1],
+			"to": [11, 22, 0],
+			"rotation": {"angle": 0, "axis": "y", "origin": [-2, 1, 0]},
+			"faces": {
+				"north": {"uv": [0, 0, 3, 2], "texture": "#3"},
+				"east": {"uv": [5, 0, 6, 2], "texture": "#3"},
+				"south": {"uv": [0, 2, 3, 4], "texture": "#3"},
+				"west": {"uv": [2, 5, 3, 7], "texture": "#3"},
+				"up": {"uv": [3, 2, 6, 3], "texture": "#3"},
+				"down": {"uv": [3, 3, 6, 4], "texture": "#3"}
+			}
+		},
+		{
+			"name": "holly_02",
+			"from": [8, 20, -1],
+			"to": [9, 21, 0],
+			"rotation": {"angle": 0, "axis": "y", "origin": [-2, 0, 0]},
+			"faces": {
+				"north": {"uv": [6, 0, 7, 1], "texture": "#3"},
+				"west": {"uv": [6, 1, 7, 2], "texture": "#3"},
+				"up": {"uv": [6, 2, 7, 3], "texture": "#3"},
+				"down": {"uv": [3, 6, 4, 7], "texture": "#3"}
+			}
+		},
+		{
+			"name": "holly_03",
+			"from": [9, 19, -1],
+			"to": [10, 20, 0],
+			"rotation": {"angle": 0, "axis": "y", "origin": [-1, -1, 0]},
+			"faces": {
+				"north": {"uv": [6, 0, 7, 1], "texture": "#3"},
+				"west": {"uv": [6, 1, 7, 2], "texture": "#3"},
+				"up": {"uv": [6, 2, 7, 3], "texture": "#3"},
+				"down": {"uv": [3, 6, 4, 7], "texture": "#3"}
+			}
+		},
+		{
+			"name": "holly_03",
+			"from": [14, 20, -1],
+			"to": [15, 21, 0],
+			"faces": {
+				"north": {"uv": [6, 3, 7, 4], "texture": "#3"},
+				"east": {"uv": [4, 6, 5, 7], "texture": "#3"},
+				"south": {"uv": [6, 4, 7, 5], "texture": "#3"},
+				"up": {"uv": [5, 6, 6, 7], "texture": "#3"},
+				"down": {"uv": [6, 6, 7, 7], "texture": "#3"}
+			}
+		},
+		{
+			"name": "holly_04",
+			"from": [12, 21, -1],
+			"to": [14, 22, 0],
+			"faces": {
+				"north": {"uv": [3, 5, 5, 6], "texture": "#3"},
+				"east": {"uv": [0, 7, 1, 8], "texture": "#3"},
+				"south": {"uv": [5, 5, 7, 6], "texture": "#3"},
+				"west": {"uv": [7, 0, 8, 1], "texture": "#3"},
+				"up": {"uv": [0, 6, 2, 7], "texture": "#3"}
+			}
+		},
+		{
+			"name": "berry_01",
+			"from": [11.75, 19.75, -2],
+			"to": [13.75, 21.75, -1],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0.75, 0.75, 0]},
+			"faces": {
+				"north": {"uv": [3, 0, 5, 2], "texture": "#3"},
+				"east": {"uv": [0, 4, 1, 6], "texture": "#3"},
+				"west": {"uv": [1, 4, 2, 6], "texture": "#3"},
+				"up": {"uv": [2, 4, 4, 5], "texture": "#3"},
+				"down": {"uv": [4, 4, 6, 5], "texture": "#3"}
+			}
+		},
+		{
+			"name": "berry_02",
+			"from": [9.25, 18.75, -2],
+			"to": [11.25, 20.75, -1],
+			"rotation": {"angle": 0, "axis": "y", "origin": [-1.75, -0.25, 0]},
+			"faces": {
+				"north": {"uv": [3, 0, 5, 2], "texture": "#3"},
+				"east": {"uv": [0, 4, 1, 6], "texture": "#3"},
+				"west": {"uv": [1, 4, 2, 6], "texture": "#3"},
+				"up": {"uv": [2, 4, 4, 5], "texture": "#3"},
+				"down": {"uv": [4, 4, 6, 5], "texture": "#3"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [65, 0, 0],
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [65, 0, 0],
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"firstperson_righthand": {
+			"rotation": [0, 91, 26],
+			"translation": [0.5, -0.25, 2],
+			"scale": [0.25, 0.25, 0.25]
+		},
+		"firstperson_lefthand": {
+			"rotation": [0, 91, 25],
+			"translation": [1.13, 1, 1.13],
+			"scale": [0.25, 0.25, 0.25]
+		},
+		"ground": {
+			"translation": [0, 2, 0],
+			"scale": [0.75, 0.75, 0.75]
+		},
+		"gui": {
+			"rotation": [22.5, 135, 0],
+			"translation": [9, -12, 0],
+			"scale": [1.12, 1.12, 1.12]
+		},
+		"head": {
+			"translation": [1.25, -4.25, 0],
+			"scale": [0.8, 0.8, 0.8]
+		},
+		"fixed": {
+			"translation": [-4.25, -15, 10.25],
+			"scale": [1.25, 1.25, 1.25]
+		},
+		"on_shelf": {
+			"rotation": [0, -180, 0],
+			"translation": [0, 0, -10]
+		}
+	}
+}
