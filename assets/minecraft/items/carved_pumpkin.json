@@ -1,0 +1,97 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "minecraft:custom_name",
+    "cases": [
+      {
+        "when": "Antlers",
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/antlers"
+        }
+      },
+      {
+        "when": "Elf Hat",
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/elf_hat"
+        }
+      },
+      {
+        "when": "Holly Left",
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/holly_left"
+        }
+      },
+      {
+        "when": "Holly Right",
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/holly_right"
+        }
+      },
+      {
+        "when": "Ice Crown",
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/ice_crown"
+        }
+      },
+      {
+        "when": "Santa Hat",
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/santa_hat"
+        }
+      },
+      {
+        "when": "Snowman Face",
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/snowman_face"
+        }
+      },
+      {
+        "when": "Top Hat",
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/top_hat"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "minecraft:custom_model_data",
+      "index": 0,
+      "cases": [
+        {
+          "when": "christmas_trophy_1st",
+          "model": {
+            "type": "minecraft:model",
+            "model": "item/trophy_santa_hat_diamond"
+          }
+        },
+        {
+          "when": "christmas_trophy_2nd",
+          "model": {
+            "type": "minecraft:model",
+            "model": "item/trophy_santa_hat_gold"
+          }
+        },
+        {
+          "when": "christmas_trophy_3rd",
+          "model": {
+            "type": "minecraft:model",
+            "model": "item/trophy_santa_hat_copper"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "minecraft:block/carved_pumpkin"
+      }
+    }
+  }
+}
