@@ -433,12 +433,11 @@
 			"scale": [0.8, 0.8, 0.8]
 		},
 		"fixed": {
-			"rotation": [0, -180, 0],
-			"translation": [0, -6.8633, 0],
-			"scale": [0.47333, 0.47333, 0.47333]
+			"rotation": [-90, 0, 0],
+			"translation": [0, 1, 8.75]
 		},
 		"on_shelf": {
-			"rotation": [0, 180, 0]
+			"rotation": [0, -180, 0]
 		}
 	}
 }
