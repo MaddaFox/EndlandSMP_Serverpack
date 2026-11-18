@@ -140,8 +140,8 @@
 			"translation": [0, -2.25, 2.5]
 		},
 		"fixed": {
-			"translation": [0, -8, 0],
-			"scale": [0.7, 0.7, 0.7]
+			"rotation": [-90, 0, 0],
+			"translation": [0, 2.5, 8.75]
 		},
 		"on_shelf": {
 			"rotation": [34, 0, 0],
