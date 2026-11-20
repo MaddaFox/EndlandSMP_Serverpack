@@ -1,0 +1,48 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "minecraft:custom_name",
+    "cases": [
+      {
+        "when": "Chain Lights",
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/chain_lights"
+        }
+      },
+      {
+        "when": "Twinkle Lights",
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/tinkle_lights"
+        }
+      },
+      {
+        "when": "Blue Twinkle Lights",
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/tinkle_lights_blue"
+        }
+      },
+      {
+        "when": "Red Twinkle Lights",
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/tinkle_lights_red"
+        }
+      },
+      {
+        "when": "Green Twinkle Lights",
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/tinkle_lights_green"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/lantern"
+    }
+  }
+}
