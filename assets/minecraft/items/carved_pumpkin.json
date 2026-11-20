@@ -19,7 +19,7 @@
         }
       },
       {
-        "when": "Elf Hat - Ears",
+        "when": "Elf Hat Ears",
         "model": {
           "type": "minecraft:model",
           "model": "item/elf_hat_ears"
