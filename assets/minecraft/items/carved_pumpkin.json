@@ -12,6 +12,13 @@
         }
       },
       {
+        "when": "Bday Hat",
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/bday_hat"
+        }
+      },
+      {
         "when": "Elf Hat",
         "model": {
           "type": "minecraft:model",
