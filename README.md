@@ -19,6 +19,7 @@ Most custom items can be obtained by renaming the corresponding vanilla item in 
 
   **Anvil Items:**
   - Antlers
+  - Bday Hat
   - Elf Ears
   - Elf Hat
   - Elf Hat Ears
@@ -51,6 +52,10 @@ Most custom items can be obtained by renaming the corresponding vanilla item in 
 
   **Anvil Items:**
   - Chain Lights
+    - Copper
+    - Exposed Copper
+    - Weathered Copper
+    - Iron
   - Twinkle Lights
     - Blue
     - Green
@@ -71,5 +76,6 @@ This resource pack is made specifically for the Endlands SMP. It introduces cust
 ### Credits & Inspiration
 
 - **[Strings & Things](https://modrinth.com/resourcepack/strings-and-things)** by [Emphur](https://modrinth.com/user/Emphur) – Inspiration for custom models. (String/Chain Lights)
+- **[Wearable Christmas Hats](https://www.curseforge.com/minecraft/texture-packs/wearable-christmas-hats)** by [Reijvi](https://www.curseforge.com/members/reijvi/projects) - Inspiration for custom elf and santa hats.
 
 Thank you for the creative inspiration!
