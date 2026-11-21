@@ -75,7 +75,7 @@ This resource pack is made specifically for the Endlands SMP. It introduces cust
 
 ### Credits & Inspiration
 
-- **[Strings & Things](https://modrinth.com/resourcepack/strings-and-things)** by [Emphur](https://modrinth.com/user/Emphur) – Inspiration for custom models. (String/Chain Lights)
+- **[Strings & Things](https://modrinth.com/resourcepack/strings-and-things)** by [Emphur](https://modrinth.com/user/Emphur) – Inspiration / custom models, textures, and inspiration. (String/Chain Lights)
 - **[Wearable Christmas Hats](https://www.curseforge.com/minecraft/texture-packs/wearable-christmas-hats)** by [Reijvi](https://www.curseforge.com/members/reijvi/projects) - Inspiration for custom elf and santa hats.
 
 Thank you for the creative inspiration!
