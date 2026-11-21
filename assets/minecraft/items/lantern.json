@@ -12,6 +12,27 @@
         }
       },
       {
+        "when": "Copper Chain Lights",
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/copper_chain_lights"
+        }
+      },
+      {
+        "when": "Exposed Copper Chain Lights",
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/exposed_copper_chain_lights"
+        }
+      },
+      {
+        "when": "Weathered Copper Chain Lights",
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/weathered_copper_chain_lights"
+        }
+      },
+      {
         "when": "Twinkle Lights",
         "model": {
           "type": "minecraft:model",
